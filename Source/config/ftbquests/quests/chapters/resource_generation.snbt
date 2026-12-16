@@ -683,7 +683,7 @@
 			shape: "hexagon"
 			tasks: [{
 				id: "040406F0404C8971"
-				item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:diamond_seeds)item(mysticalagriculture:emerald_seeds)item(mysticalagriculture:netherite_seeds)item(mysticalagriculture:platinum_seeds)item(mysticalagriculture:vibrant_alloy_seeds)item(mysticalagriculture:cyanite_seeds)item(mysticalagriculture:end_steel_seeds)item(mysticalagriculture:wither_skeleton_seeds))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:diamond_seeds)item(mysticalagriculture:emerald_seeds)item(mysticalagriculture:netherite_seeds)item(mysticalagriculture:platinum_seeds)item(mysticalagriculture:vibrant_alloy_seeds)item(mysticalagriculture:cyanite_seeds)item(mysticalagriculture:end_steel_seeds)item(mysticalagriculture:wither_skeleton_seeds)item(mysticalagriculture:entro_crystal_seeds))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 14.0d

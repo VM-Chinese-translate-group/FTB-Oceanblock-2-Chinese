@@ -14,7 +14,7 @@
 			click_action: "open_uri:https://moddedmc.wiki/en/project/oritech/latest/docs/particle_accelerator"
 			height: 1.0d
 			id: "4E8852C316EB8217"
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "jei:textures/gui/sprites/icons/info.png"
 			rotation: 0.0d
 			width: 1.0d
 			x: 16.5d
@@ -85,7 +85,7 @@
 			click_action: "open_uri:https://moddedmc.wiki/en/project/oritech/latest/docs/reactor/introduction"
 			height: 1.0d
 			id: "4B55338D272BBA2D"
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "jei:textures/gui/sprites/icons/info.png"
 			rotation: 0.0d
 			width: 1.0d
 			x: 19.0d

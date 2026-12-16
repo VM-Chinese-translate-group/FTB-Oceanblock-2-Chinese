@@ -16,11 +16,9 @@
 	chapter.391B65CD04A90459.title: "Power Generation"
 	chapter.3CE58B5907FB2A58.title: "Actually Additions"
 	chapter.3D9342DE6B42E055.title: "Steaming Ahead"
-	chapter.3D9A31BF244C655B.title: "Oritech"
 	chapter.4F3A96EA45522F0A.title: "loot testing chapter"
 	chapter.5662FDBA94728F7A.title: "Getting Started"
 	chapter.58F6AEE2F2B62190.title: "The Rift Below"
-	chapter.5E8A8204B453F2ED.title: "Actually Additions"
 	chapter.642768EC48CAFC60.title: "NauTec"
 	chapter.6A58A6F56CD199A3.title: "Integrated Dynamics"
 	chapter.6CA0553DF634A937.title: "Ars Nouveau"
@@ -88,7 +86,6 @@
 	quest.016E959A387A1E03.quest_desc: ["[\"Crushing endstone allows you to craft \", {\"text\": \"Purple Chalk\", \"color\": \"#9D7AD0\"}, \", which is the next tier of Chalk we'll need to perform better Rituals.\"]"]
 	quest.016E959A387A1E03.quest_subtitle: "Chalk of Infusion"
 	quest.016E959A387A1E03.title: "{\"text\": \"Purple Chalk\", \"color\": \"#9D7AD0\"}"
-	quest.0184DFBEEBDF9FCC.quest_desc: ["Improves energy capacity and energy transfer rate."]
 	quest.019C7CBC9B62C803.quest_desc: [
 		"Don't like the look of Drawers? Make &aFramed Drawers&r instead!"
 		""
@@ -100,9 +97,6 @@
 		"- 4th Slot: Divider Texture"
 	]
 	quest.019C7CBC9B62C803.title: "&fFramed Drawers"
-	quest.019EE5EE7C2637D8.quest_desc: ["Killed the Final Rift Boss"]
-	quest.019EE5EE7C2637D8.quest_subtitle: "The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown."
-	quest.019EE5EE7C2637D8.title: "Eldrich's Bane"
 	quest.01B764188498B1FD.quest_desc: [
 		"&bQuality Multiplier&r: x1.0"
 		""
@@ -185,14 +179,12 @@
 		"This generator extracts free energy from the vibrations of the crystals within it to generate around 20 AE/t. Due to excess vibrations, you can only have one of these per AE network."
 	]
 	quest.0224277CBEC1375E.title: "&fPowering Your &bNetwork"
-	quest.02691C84246749D7.quest_desc: ["Improves energy efficiency."]
 	quest.026A64F01C301119.quest_desc: [
 		"&aHOP Graphite Dust&r can be smelted down to make &3HOP Graphite Ingots&r."
 		""
 		"These ingots are used to make more advanced crafted items, like the &dHV Accumulator&r."
 	]
 	quest.026A64F01C301119.title: "&3HOP Graphite&r"
-	quest.02A73D3198ED97AC.quest_desc: ["By throwing redstone dust into the laser, you can get &aRestonia Crystals&r, which is used in most &6Actually Additions&r recipes."]
 	quest.02F52598328E84A0.quest_desc: [
 		"By combining our new &bReinforced Alloys&r with &cAdvanced Control Circuits&r, we can create &9Elite Control Circuits&r."
 		""
@@ -226,7 +218,6 @@
 		"&l&cWARNING!&r Removing a linked block without stopping the laser will mine all blocks in the laser's line of sight."
 	]
 	quest.036C11AC70835846.title: "&fThe Power Of The &dEnd"
-	quest.039D9B5BCDE27C8D.title: "Rafts"
 	quest.03A7D3280ECF5076.quest_desc: [
 		"&aPrismarine Crystal Shards&r are a used for most of the advanced items and machinery."
 		""
@@ -325,7 +316,6 @@
 	]
 	quest.04DA6581C64FFF5F.quest_subtitle: "Early AE2?"
 	quest.04DA6581C64FFF5F.title: "&aStorage Terminal"
-	quest.04E8D01D51662840.quest_desc: ["The &aLens of Color&r shoots a laser that phases through objects and changes the color of items like stained glass and stained glass panes, carpets, dyes, wool, and glazed terracotta."]
 	quest.04F50469BCFB8188.title: "&5Eclipse Alloy Shovel"
 	quest.04F9459458972A20.quest_desc: [
 		"&dSource&r is the power of Ars."
@@ -655,14 +645,6 @@
 	]
 	quest.098FC37FAEAFCA33.quest_subtitle: "Start of Replication"
 	quest.098FC37FAEAFCA33.title: "&6Replication&f"
-	quest.0A0B0AA3DC627502.quest_desc: [
-		"The &aAtomic Reconstructor&r is used to crystalize materials and is one of the main machines used in &6Actually Additions&r."
-		""
-		"When provided with power, it will shoot a laser beam up to ten blocks away, or until the laser comes into contact with another block."
-		""
-		"It will crystalize any dropped items or blocks placed on either side of the laser."
-	]
-	quest.0A0B0AA3DC627502.title: "Atomic Reconstructor"
 	quest.0A0DDECA61681E6E.quest_desc: [
 		"I was RIGHT!"
 		""
@@ -746,7 +728,6 @@
 		"Use this to make &9Source Gems&r, which is one of the main crafting mats in the mod! To do this, place in a piece of Lapis and give it some time. Once the progress reaches 100%, it will convert it into a Gem!"
 	]
 	quest.0A9CA5D70C2FD76F.title: "&aImbuement Chamber"
-	quest.0AA83BA25921FC51.quest_desc: ["Increases working area size of &aDestroyer Blocks&r and &aEnderic Lasers&r."]
 	quest.0ABD10520EAB1C57.quest_desc: [
 		"&aStorage Controllers&r allow you to connect and interact with several drawers at once. These are amazing for automating items going in and out of your drawer system!"
 		""
@@ -877,7 +858,6 @@
 	quest.0C0B04B6FEFD2928.title: "&aAdvanced Importer"
 	quest.0C0E16939C8567C6.quest_desc: ["You can also repair armor and tools with the power of an &dAfrit&r."]
 	quest.0C0E16939C8567C6.title: "&dOther Repairing Rituals"
-	quest.0C226C290A4E1694.quest_desc: ["Double byproduct amount in &aFragment Forge&r. Increases block breaking yield in &aDestroyer Blocks&r and &aEnderic Lasers&r."]
 	quest.0C24D8CD961D86B2.quest_desc: [
 		"[\"With \", {\"text\": \"Gray\", \"color\": \"#929292\"}, \" and \", {\"text\": \"Orange\", \"color\": \"#FCA645\"}, \" chalks, you can now upgrade your \", {\"text\": \"Ophynx' Calling\", \"color\": \"#FF5555\"}, \" to \", {\"text\": \"Abras' Open Conjure\", \"color\": \"#FF55FF\"}, \".\"]"
 		""
@@ -941,9 +921,6 @@
 		"Note: &dSpirit Attuned Crystals&r are great to use in your Enchanting setups!"
 	]
 	quest.0D0892AD0DB44795.title: "&fSpirit Attuned Gem"
-	quest.0D3562F9852B0288.quest_desc: ["Opened 50 Treasure Chests"]
-	quest.0D3562F9852B0288.quest_subtitle: "I Always felt that you were Destined for something great."
-	quest.0D3562F9852B0288.title: "Treasure Hunter II"
 	quest.0D4C45BBECC8A780.quest_desc: ["Improves operation speed and energy efficiency."]
 	quest.0D4C45BBECC8A780.title: "&fSynergy Matrix Addon"
 	quest.0D79C07499BF6E95.quest_desc: [
@@ -1087,7 +1064,6 @@
 	quest.0FC3672189B0854D.title: "&cIesnium"
 	quest.0FC36AA9604A7852.quest_desc: ["Craft &6The Heart of the Rift&r."]
 	quest.0FC36AA9604A7852.title: "&6Heart of the Rift"
-	quest.101199020D1686F3.quest_desc: ["&aFlax Seeds&r give you string when harvested."]
 	quest.10143533A2437ABE.quest_desc: [
 		"&aSilicon&r is needed for crafting most of the electronic parts in the mod, including creating completed &aProcessors&r. Silicon is crafted by smelting down &bCertus Dust&r."
 		""
@@ -1200,11 +1176,6 @@
 		"To do that, you'll need to make the &aNovice Spell Book&r. This allows you to create, store, and cast Tier 1 Spells! It also comes with some basic spell knowledge (called &aGlyphs&r) already learned to help you craft your first spell!"
 	]
 	quest.1114D1FD164E514B.title: "&fWelcome To &dArs Nouveau&f!"
-	quest.11335072AFE67ED2.quest_desc: [
-		"When &aWorms&r are placed down on grass or dirt, they will till, hydrate, and speed up crop growth in a 3x3 area around them."
-		""
-		"&aWorms&r can be found by tilling grass with a hoe and removed by simply breaking the block they are on."
-	]
 	quest.1134A9C11D1AD524.quest_desc: [
 		"To get &cRossinite&r, you will first need to build a fluid fueled &dReactor&r and power it with &2Verderium&r to convert its liquid form into its reactant form."
 		""
@@ -1219,8 +1190,6 @@
 		"This machine is the start of the &eTier 2 Ore Processing Chain&r, and requires &bOxygen&r to break down raw ores into &aOre Chunks&r."
 	]
 	quest.114B4840D2FA1CDF.title: "&aPurifying Ores"
-	quest.11608CD72B2B273A.quest_subtitle: "Flint and Steel Recipe now Requires Cast Iron"
-	quest.11608CD72B2B273A.title: "Flint and \"Cast\" Steel"
 	quest.117131CF7E2FE2DE.quest_desc: [
 		"&bBase Effect&r: Experience Gained"
 		""
@@ -1445,7 +1414,6 @@
 		"Notes: The &aDiving Helmet&r allows you to see better underwater. The &aDiving Chestplate&r can store air for you to breathe underwater for a small amount of time when wearing the full suit."
 	]
 	quest.141F7BD2B1A4CC74.title: "&fMakeshift Diving Suit"
-	quest.1425B53D11BD10C8.quest_subtitle: "from Gravel Sluicing with a Gold Mesh"
 	quest.143E07D2565798AB.quest_desc: [
 		"&6Oritech&r is all about building &bMultiblock Machines&r, most of which require using &aMachine Cores&r. You can always check to see how many cores are needed by checking the tooltip of the machine."
 		""
@@ -1470,7 +1438,6 @@
 		"&bImmunity Effect&r: None"
 	]
 	quest.14844C0E66FD7F44.title: "&fGarnet"
-	quest.1500BA1F8E090DCD.quest_desc: ["Dropping &aCrystallized Canola Seeds&r into &aRefined Oil&r will turn it into &cCrystallized Oil&r, which still has one last upgrade."]
 	quest.1507B28963B38101.quest_desc: [
 		"Tired of having manually craft all your components? Then the &aAutomated Engineer's Workbench&r is the right tool for you!"
 		""
@@ -1641,7 +1608,6 @@
 	]
 	quest.18907A87ADAF85D8.quest_subtitle: "Start of Oritech"
 	quest.18907A87ADAF85D8.title: "&cTime To Spin"
-	quest.189B63954C33B448.quest_desc: ["&aCoffee Beans&r can be found in the wild, and can be harvested to make &aCoffee&r."]
 	quest.189DE52ADD270985.quest_desc: ["The basic &aLens&r is only used as a crafting material for other lenses."]
 	quest.189DE52ADD270985.title: "&fLens"
 	quest.18A73FAF4D0F9F40.quest_desc: [
@@ -1729,7 +1695,6 @@
 		"&bEffect&r: Movement Speed"
 	]
 	quest.1A183C6EA50C9ADF.title: "&fSilver Banding"
-	quest.1A30CB762AD78CD2.quest_desc: ["Applicable to &aEnderic Lasers&r. Targets living entities."]
 	quest.1A3C52B662D8237B.quest_desc: ["With the power of &9Blue Chalk&r, you are capable of drawing &6Fatma's Incentivized Attraction&r to summon and bind &6Marids&r to your will."]
 	quest.1A3C52B662D8237B.quest_subtitle: "Summoning Pentacle: Tier 6"
 	quest.1A3C52B662D8237B.title: "&6Fatma's Incentivized Attraction"
@@ -1784,7 +1749,6 @@
 		"You can learn more about this tool in the &aMekanism&r chapter!"
 	]
 	quest.1ABA5F2ECAA6D9D2.title: "&aMekanism"
-	quest.1ABD3BBA8EC1EA70.quest_subtitle: "Maybe Basic MC Sapplings only."
 	quest.1AF177BD838F7F69.quest_subtitle: "Tier 3 Energy Storage"
 	quest.1AF177BD838F7F69.title: "&fVibrant Capacitor Bank"
 	quest.1AF853BD7AFAF0C6.quest_desc: ["This upgrade will increase the efficiency of chemical-based machines."]
@@ -1806,9 +1770,6 @@
 	quest.1B2E6CA3642024B7.title: "&fMaterializer"
 	quest.1B3B2B9697D7AEA6.quest_desc: ["Combines all of the best tools you can make into one!"]
 	quest.1B3B2B9697D7AEA6.title: "&5Eclipse Alloy Paxel"
-	quest.1B61B120412D739E.quest_desc: ["Opened 10 Treasure Chest"]
-	quest.1B61B120412D739E.quest_subtitle: "Sic Parvis Magna"
-	quest.1B61B120412D739E.title: "Treasure Hunter I"
 	quest.1B9C122BAE5A64BC.quest_desc: [
 		"&cDemonic Partners&r are a nice way to get rid of that feeling of loneliness."
 		""
@@ -1825,7 +1786,6 @@
 	]
 	quest.1BE00286EDFBF416.title: "&fFurnace"
 	quest.1C044AAAA1306C6F.title: "&dFamiliar &fBeds"
-	quest.1C0BEA558D8ED5C8.title: "Cast Iron"
 	quest.1C58933205E5C96D.quest_desc: [
 		"Once you've set up some basic &bSteam Power&r, this can only carry you so far!"
 		""
@@ -1872,7 +1832,6 @@
 	quest.1CBB7F801A4C554C.title: "&61048576b Fluid Storage Part"
 	quest.1CD21F10064581B4.quest_subtitle: "Chalk of Nature"
 	quest.1CD21F10064581B4.title: "&aGreen Chalk"
-	quest.1CD547496B322D1F.quest_subtitle: "The First Air Compressor (Also Unlocks the Pneumatic Craft Chapter)"
 	quest.1CEA8C4CF222E70B.quest_desc: [
 		"Just as a recap so we don't get lost, a Tier 3 chain looks like this!"
 		""
@@ -1954,7 +1913,6 @@
 		"Brittle &aSpirit Attuned Gems&r house a &cDjinni&r that allows harvesting the ores, but the durability is extremely low."
 	]
 	quest.1EAF085D3C13253B.title: "&cInfused Pickaxe"
-	quest.1EBC31399A1C09E3.title: "Gravel from Cobble Smashing"
 	quest.1EBD69E2E7CEE693.quest_desc: [
 		"I can’t see it, but I can feel it... "
 		""
@@ -1991,7 +1949,6 @@
 		"To craft wires, combine a plate with &aWire Cutters&r in the same way."
 	]
 	quest.1EFED5AC265CDB0C.title: "&fMetal Plates \\&\\ Wires"
-	quest.1F070E0ED665AB82.title: "Extra Metals from Sand"
 	quest.1F09A28387DA18A6.quest_desc: [
 		"Items with unique properties (NBT Data), such as damaged or enchanted equipment will take up one item type for each variation."
 		""
@@ -2090,7 +2047,6 @@
 		"Using a &bDiamond&r on the latch of an &aEnder Chest&r will move it to a separate private network for the player that used the diamond. This is especially good for server use."
 	]
 	quest.1FEEBCA6D633B479.title: "&aEnder Storage"
-	quest.1FFD5286C83B6A61.title: "Agriculture"
 	quest.2061FEEF44253E13.title: "&fItem Card"
 	quest.206987FC6B1524F8.quest_desc: [
 		"The &aAtomic Reconstructor&r is used to crystalize materials and is one of the main machines used in &6Actually Additions&r."
@@ -2114,9 +2070,6 @@
 	quest.208A53545D649C8D.title: "&aMachine Upgrades&r"
 	quest.20AC15DC1E6E47D7.quest_desc: ["This upgrade works just like the Smelter upgrade, and allows you to autosmelt mob drops when installed."]
 	quest.20AC15DC1E6E47D7.title: "&fUpgrade: Smoker"
-	quest.20B5856D277FA42E.quest_desc: ["Travelled (X) Distance"]
-	quest.20B5856D277FA42E.quest_subtitle: "You went to Far Lands in seek of.... a trophy?"
-	quest.20B5856D277FA42E.title: "A Distant Traveller"
 	quest.20CC7D7B65AE1BB4.title: "&5Eclipse Alloy Helmet"
 	quest.210833F817D7AF9E.quest_desc: ["The &6Netherite Crafter&r has 81 &aPattern&r slots and works as fast as a fully upgraded &dDiamond Crafter&r."]
 	quest.210833F817D7AF9E.title: "&6Netherite Crafter"
@@ -2149,7 +2102,6 @@
 	quest.212600F8D3C1E1EB.title: "&dLithium Dust"
 	quest.212F163A18A332A1.quest_desc: ["&aEmpowered Palis Crystals&r are used to create &aGreenhouse Glass&r, which can be extremely useful as a roof above your farm."]
 	quest.212F163A18A332A1.title: "&fEmpowered Palis Crystal"
-	quest.213586D4048F0C4C.quest_desc: ["&aCanola&r can be used to generate energy via &aCanola Oil&r variants."]
 	quest.215E7EB95A7C64A3.quest_desc: [
 		"Every second matters, and that's why you should shove them in the &6Temporal Pouch&r."
 		""
@@ -2176,7 +2128,6 @@
 		"The time it takes to deliver items is constant, regardless of the distance the drone has to fly. However, the energy cost increases with distance."
 	]
 	quest.21723F4B52A69BE9.title: "&aDrone Port"
-	quest.21AF62047CAF4930.quest_desc: ["Allows access to specified inventory slots."]
 	quest.21BB7CE008421132.quest_desc: [
 		"If I want to be able to break up metals into dusts, I'll need to use something that is powered."
 		""
@@ -2316,7 +2267,6 @@
 		"In the early game, this is also the best way to get &3Coal Dust&r to make &6Carbon Fibre Strands&r."
 	]
 	quest.24CE908ED60FD514.title: "&fIt's Crushing Time"
-	quest.24E318CEF8047518.title: "Cobblestone Hammer"
 	quest.24E7FEB8D24FAB4A.quest_desc: [
 		"The &aChemical Injection Chamber&r is used to combine a gas with a block to create a new item. While this machine can be used to oxidize copper or bring dead coral back to life, it's mostly used as the starting chain for the &aTier 3 Ore Processing Chain&r."
 		""
@@ -2384,7 +2334,6 @@
 		"To charge your &aProsperity Seed&r, simply throw it in the laser coming out of a powered &aAtomic Reconstructor&r."
 	]
 	quest.259818648228F2E9.title: "&2Charged Prosperity Seeds"
-	quest.25BA38ACF637CBB4.quest_desc: ["The &aLens of Certain Death&r deals damage to all entities in the beam and is strong enough to one-hit a player."]
 	quest.25EB6E3274347822.quest_desc: [
 		"The &dEnergized Induction Matrix&r is the ultimate way to store tons of power!"
 		""
@@ -2437,7 +2386,6 @@
 		"&6&o&nTASK&r: Explore the different crafting uses of &bNether Quartz&r."
 	]
 	quest.2642E8FE5AD1E8C3.title: "&fConductive Resources&r"
-	quest.264A71DD48ED7405.title: "Tier II Rafts"
 	quest.264C4CE122513D7B.quest_desc: [
 		"The &6Master Marid Miner&r is the most powerful miner &bSpirit&r."
 		""
@@ -2503,7 +2451,6 @@
 	quest.2765AC7C3E0350FE.title: "&9Spawning Mobs"
 	quest.276D2B384F21AC10.quest_desc: ["The &aFerricore Sword&r is a little better than Iron, can equipped with the &aMob Scanner&r upgrade."]
 	quest.276D2B384F21AC10.title: "&fFerricore Sword"
-	quest.27932384D4486DEE.quest_subtitle: "Instead of being made by Iron, now made with Cast Iron"
 	quest.27C5F8272212B35A.quest_desc: [
 		"Mekanism is all about creating big tech factories, and that means it is time to upgrade our machines!"
 		""
@@ -2528,7 +2475,6 @@
 	quest.283EA4E7BA93DA11.title: "&fEmpowering Crystals"
 	quest.28493A960B770451.quest_desc: ["Each &dTier 3 Dimensional Storage Stablizer&r adds 2048000 items, and 256 item types, up to four &aStablizers&r."]
 	quest.28493A960B770451.title: "&dTier 3 Dimensional Storage Stabilizer"
-	quest.28686EDF0688E9B2.title: "Rations"
 	quest.287D00E1CE70F334.quest_desc: [
 		"The &2Improved Blast Furnace&r is a large multiblock machine that functions the same as the &aCrude Blast Furnace&r, but has some extra features:"
 		""
@@ -2612,8 +2558,6 @@
 		"&eNote&r: Distances beyond 30 blocks will have a chance to lose some Source when warping."
 	]
 	quest.29CEF5D43415B227.title: "&dWarping Source"
-	quest.29E54FE9BC112938.quest_subtitle: "Probably Mainly Iron"
-	quest.29E54FE9BC112938.title: "\"Metal\" Pieces"
 	quest.2A1AE478A678C1A9.title: "&fEnergy Interfaces"
 	quest.2A5C2E704DE70301.title: "&cBlazegold Sword"
 	quest.2A8CE31467C66033.quest_desc: [
@@ -2960,7 +2904,6 @@
 	]
 	quest.2DDC9D75FBFA1F3C.quest_subtitle: "Time To Change Those Variables"
 	quest.2DDC9D75FBFA1F3C.title: "&dLogic Programmer"
-	quest.2DE1D6A750F9A659.title: "Random Junk"
 	quest.2E01CCF4FC7D949F.quest_desc: [
 		"&aThe Ender&r is a basic sword made of &aDark Steel&r."
 		""
@@ -3022,11 +2965,6 @@
 		"Note: All machines will require at least one &aRedstone Engineering Block&r!"
 	]
 	quest.2E9C2F524BE5FC10.title: "&fEngineering Blocks"
-	quest.2EA270E86C9BEEDF.quest_desc: [
-		"The &aLens of the Miner&r can create ores out of blocks in sight."
-		""
-		"When the laser hits a block of stone, it will convert it into overworld ores, and when it hits a block of netherrack it will be converted into nether ores."
-	]
 	quest.2EAA02B80B0E4D5A.title: "&34096B Fluid Storage Part"
 	quest.2EBDE5767588B43C.quest_desc: [
 		"To create &6Awakened Supremium&r, we'll need a dust that only drops from the &5Ender Dragon&r or the &5Wither&r."
@@ -3205,11 +3143,6 @@
 		"This is used to make &6Ethene&r, &6HDPE Pellets&r, and more!"
 	]
 	quest.31705AD5BE50E2CB.title: "&fPressurized Reaction Chamber"
-	quest.31D90C3311F7ABC0.quest_desc: [
-		"Improves energy capacity and energy transfer rate."
-		""
-		"Acts as an energy proxy."
-	]
 	quest.31EE85CB88AE2AAC.quest_desc: ["This simple &bRitual&r allows you repair any chalk to full durability again."]
 	quest.31EE85CB88AE2AAC.title: "&cChalk Repairs"
 	quest.31FD89FA8B730048.quest_desc: [
@@ -3342,9 +3275,6 @@
 		"The &aMachine Reader&r allows you to read information from a machine block, such as: its temperature, available recipe list, energy values, and many more..."
 	]
 	quest.33CD8F19B27FA484.title: "&fReading Networks \\&\\ Machines"
-	quest.33DF8F5B0E690B14.quest_desc: ["The Campfire accepts any Coal to be \"the fuel\" so adding a custom recipe that uses Straw or Canvas Could be a cool alternative as it still counts as \"fuel\"."]
-	quest.33DF8F5B0E690B14.quest_subtitle: "Will require a Custom Recipe of Course."
-	quest.33DF8F5B0E690B14.title: "Campfire from Straw"
 	quest.33E4C81B762892B2.quest_desc: [
 		"&6Oritech&r is a tech mod centered around customizable multiblock machines that will change the way you use tech mods!"
 		""
@@ -3380,7 +3310,6 @@
 	quest.3429ADCC43607897.title: "&fReprocessing &2Extra Seeds"
 	quest.344A14365BC03575.quest_subtitle: "Transfers Items"
 	quest.344A14365BC03575.title: "&fMekanism's Item Pipes"
-	quest.3452C08EF638CD38.quest_desc: ["The &aCanola Press&r turns the &aCanola&r crop into &aCanola Oil&r which can be processed into &aRefined Oil&r."]
 	quest.3490E1E29396D066.title: "&aTier 1 &fSeeds"
 	quest.349143B50076A759.quest_desc: ["Each &6Tier 4 Dimensional Storage Stablizer&r adds 4096000 items, and 512 item types, up to four &aStablizers&r."]
 	quest.349143B50076A759.title: "&6Tier 4 Dimensional Storage Stabilizer"
@@ -3469,13 +3398,7 @@
 		"Using any mode like Items or Fluids, this will configure pipes to push or pull."
 	]
 	quest.35B5935902738DCC.title: "&bConfigurator"
-	quest.35BABB5697BDE16D.quest_desc: ["Discover (X) Alternative Recipes."]
-	quest.35BABB5697BDE16D.quest_subtitle: "Even the waves of fate can break upon the shores of will."
-	quest.35BABB5697BDE16D.title: "Elminster's Prodigy"
 	quest.35C3D3804B3E3B9B.title: "&dCelestigem Boots"
-	quest.35C8B5EF01F438F6.quest_desc: ["Conquered all Structures and Dungeons"]
-	quest.35C8B5EF01F438F6.quest_subtitle: "A Reward for those who Conquered these Lands!"
-	quest.35C8B5EF01F438F6.title: "Guardian of Peace"
 	quest.35E0EDF360749CC9.title: "&fUpgrade: Elytra"
 	quest.35E8F57E93106BFE.quest_desc: [
 		"&aPatterns&r are used to store crafting or processing recipes. This can be done inside the &3Pattern Grid&r, which can hold up to a stack of &aPatterns&r at once."
@@ -3507,14 +3430,6 @@
 		"If you want to automate this, you can extract &dUnassembled PCBs&r from the sides, and &cFailed PCBs&r from the top or bottom."
 	]
 	quest.35FFAC447F36F05C.title: "&fEtching PCBs"
-	quest.3604D9F77E18F116.quest_desc: [
-		"&6Oritech&r is all about building &bMultiblock Machines&r, most of which require using &aMachine Cores&r. You can always check to see how many cores are needed by checking the tooltip of the machine."
-		""
-		"There are 7 different tiers of &aMachine Cores&r, with each increasing the total number of &bAddons&r that can be attached to the machine multiblock."
-		""
-		"For now, you can make either of the first 2 tiers to get you started!"
-	]
-	quest.3604D9F77E18F116.title: "Making Multiblocks with &aMachine Cores&r"
 	quest.361957009F62D810.quest_desc: [
 		"There will be a time where you try to pump in certain chemicals or liquids into a machine, and the wrong one goes in."
 		""
@@ -3564,12 +3479,6 @@
 		"&bAll Other Gems&f: x2.0"
 	]
 	quest.368CF829E37E0945.title: "&fBarbed Band"
-	quest.36C9D765F587DAC3.quest_desc: [
-		"&6Oritech&r adds &aOre Boulders&r throughout the overworld that contain a variety of ores surrounded by deepslate."
-		""
-		"You might want to keep track of these for later as there seems to be something deep beneath these boulders..."
-	]
-	quest.36C9D765F587DAC3.title: "That's A Nice Boulder"
 	quest.36E0D875AA8E2F66.quest_desc: [
 		"After making a trip to the Deep Dark, you can make the final tier of goo: &5Shadowpulse Goo&r."
 		""
@@ -3594,14 +3503,12 @@
 		"This can hold the same upgrades as before, with the addition of the &dDrops Teleport Upgrade&r."
 	]
 	quest.371D1FEFBD49CCFF.title: "&dCelestigem Sword"
-	quest.3720DB6B83BCA619.quest_desc: ["&l&cWARNING!&r The &aLens of Detonation&r will create a fiery explosion around the block hit by the laser."]
 	quest.37313F95E939A6F5.quest_desc: [
 		"The &dAlchemical Sourcelink&r generates Source by consuming potions from adjacent &aPotion Jars&r. The amount of Source generated depends on the complexity of the potion. The longer the potion lasts and the overall level of the potion will generate a bonus amount of Source, with multipliers for each effect a potion contains."
 		""
 		"If you're looking to automate this, you should look into making friends with &dWixies&r!"
 	]
 	quest.37313F95E939A6F5.title: "&dAlchemical Sourcelink"
-	quest.374F294AB8FB1D18.quest_desc: ["&aEmpowered Enori Crystals&r are used when crafting some advanced &6Actually Additions&r machines."]
 	quest.37CA431C28D82E55.quest_desc: [
 		"This marvel of engineering is capable of accelerating various projectiles, like Iron Rods, to very high speeds."
 		""
@@ -3985,8 +3892,6 @@
 		"&eNote&r: These can cause an immense amount of lag if used often, so try to avoid using them as much as possible."
 	]
 	quest.3D1796B4F460DBBF.title: "&fOmni-Directional Connector"
-	quest.3D5C9842B3DCD8F1.quest_subtitle: "Obtained from Cotton"
-	quest.3D5C9842B3DCD8F1.title: "String Mesh"
 	quest.3D767C3E2F0DE320.quest_desc: [
 		"To build the multiblock &6Quantum Computer&r, the structure itself is a 3x3, 4x4, or 5x5 square."
 		""
@@ -4145,7 +4050,6 @@
 	]
 	quest.400FD8861E907DDA.title: "&aDisk Interface"
 	quest.40255F6F1C60B588.title: "&fFluid Interfaces"
-	quest.402F48BE08D5E7E2.title: "Dust from Sand Smashing"
 	quest.40352D7AADCFF6BA.quest_desc: [
 		"Either I'm going to have the biggest arms in the universe.."
 		""
@@ -4258,14 +4162,6 @@
 		"It also retains the ability to create &aFerricore Ore&r, so no need to make another Primogel Goo just for Iron. Not only that, it converts Iron faster than Primogel!"
 	]
 	quest.417573A657CAED05.title: "&fCreating &cBlazegold"
-	quest.418BBCAF725705FC.quest_desc: [
-		"&bAddons&r are used to improve your Multiblock Machines depending on the type of Addon you choose to add. "
-		""
-		"These are attached to specific sides of your machines, or can be attached to a &aMachine Extender&r. Each Extender allows you to have more sides to attach more Addons!"
-		""
-		"You can always check which sides of a machine can accept an Addon by checking the &bAddon GUI&r within the machine's interface."
-	]
-	quest.418BBCAF725705FC.title: "Machine Customization!"
 	quest.41C7ED53AA36D647.quest_desc: [
 		"&cDjinnis&r can be used to fastforward time to &aDawn&r or &aDusk&r, depending on your needs."
 		""
@@ -4459,12 +4355,6 @@
 		"&aVoid Sacks&r, have the same functionality as normal ones, however, they remove items from the world instead of storing them."
 	]
 	quest.443C71D871AFAB67.title: "&fSacks"
-	quest.4474B068CE85E4A5.quest_desc: [
-		"&6Actually Additions&r mainly revolves around creating and empowering crystals by zapping them with LASERS!"
-		""
-		"To get started, you'll need to mine up some &aBlack Quartz&r."
-	]
-	quest.4474B068CE85E4A5.title: "Welcome to &6Actually Additions&r!"
 	quest.44882A0B7C12B3F6.title: "&cBlazegold Bow"
 	quest.44C976149FC10974.quest_desc: [
 		"The &bDrying Basin&r will dry an item or fluid into a new item!"
@@ -4588,7 +4478,6 @@
 		"This allows us to create items and machines that allow for wireless transmitting of pretty much everything, including creating portals!"
 	]
 	quest.479955FA73CB4C7D.title: "&bTeleportation Cores"
-	quest.47A5C0D42D8B7EF3.title: "Iron Tools"
 	quest.47AD944D7AEC4919.quest_desc: ["With access to &aEnderic Compounds&r, you can now craft &cAdvanced Machine Cores&r (Tier 4)."]
 	quest.47AD944D7AEC4919.title: "&aTier 4 Machine Cores"
 	quest.47EAA97131FD2B76.quest_desc: ["The &aRing of Growth&r grows crops in a 3 block radius around the player when charged."]
@@ -4604,8 +4493,6 @@
 	]
 	quest.4843F5564CA5810C.title: "&fDiesel Generator"
 	quest.48567556D94D1ADC.title: "&cBlazegold Axe"
-	quest.4859617EB3CF87BD.quest_subtitle: "From Deepslate, turns the deepslate into cobble when produced"
-	quest.4859617EB3CF87BD.title: "Grains of Infinity"
 	quest.487A0367385B68BC.quest_desc: ["&3Grains of the End&r shows your mastery of &6EnderIO&r."]
 	quest.487A0367385B68BC.title: "&3Grains of the End"
 	quest.4887C8EA4441F62B.quest_desc: [
@@ -4732,8 +4619,6 @@
 		"Next, place down another Ender Drawer where you'd like to use it, and then sneak-use the Linking Tool to set the frequency of the drawer."
 	]
 	quest.4A207BA624849BB8.title: "&dEnder Drawers"
-	quest.4A2F8435B7C9DCE9.quest_subtitle: "Wodden Tools should be Disabled"
-	quest.4A2F8435B7C9DCE9.title: "Flint Tools"
 	quest.4A41B30728ED1307.quest_desc: [
 		"The &2Chemical Oxidizer&r breaks down items into gases."
 		""
@@ -4742,7 +4627,6 @@
 		"If we combine this with &bOxygen&r in a Chemical Infuser, it will give us &eSulfur Trioxide&r."
 	]
 	quest.4A41B30728ED1307.title: "&fThe &2Chemical Oxidizer"
-	quest.4A4C3D6FCF6B9BBC.title: "Saltpeter"
 	quest.4A63B415FED7E777.quest_desc: [
 		"&6Uphyxes Inverted Tower&r combines the powers of &9Blue Chalk&r and &dWither Skeleton Skulls&r, allowing you to summon and bind &6Marids&r into extremely powerful items."
 		""
@@ -4795,7 +4679,6 @@
 		"&aWarden&r: Echo Shard (6+), with a chance for Music Discs/Fragments, and Smithing Templates"
 	]
 	quest.4B50B455573D924B.title: "&dAbras' Possessions"
-	quest.4B7A29B51B0D78D2.quest_desc: ["Improves operation speed, but reduces energy efficiency."]
 	quest.4BCA3115FA95C81F.quest_desc: [
 		"Trader, time, and weather &bSpirits&r experience &eEssence Decay&r while outside &9The Otherworld&r."
 		""
@@ -4852,7 +4735,6 @@
 	]
 	quest.4CDCFE544B72E6C4.title: "&5Eldritch Ancient Miner"
 	quest.4D21DB3EC7424E9A.title: "&fEnergy Card"
-	quest.4D3595910AE63CA8.title: "\"Diving\" Suit with Scuba Upgrade"
 	quest.4D5D4F2002B33DB6.quest_desc: [
 		"The &aChemical Infuser&r combines two gases into a new gas."
 		""
@@ -4994,7 +4876,6 @@
 		"When attached to the face of a machine or inventory, these can be set to allow a specific item to go into the attached block."
 	]
 	quest.4E6B0E9C678618A3.title: "&fFiltering Items"
-	quest.4E8115DC31641A2F.title: "Wood"
 	quest.4E90956E9A3ADAC9.quest_desc: [
 		"Once you've planted a few Demon's Dream Seeds, you can harvest them to acquire &aDemon's Dream Fruit&r."
 		""
@@ -5243,8 +5124,6 @@
 	quest.53031F8BB47F117D.quest_desc: ["The &aBig Solar Panel&r can generate a variable amount of energy, depending on the tier of &bMachine Core&r used to build it."]
 	quest.53031F8BB47F117D.title: "&fBig Solar Panel"
 	quest.53319642E4ECC11F.title: "&fFerricore Axe"
-	quest.53803754F28EDAC8.quest_subtitle: "Completely Balanced"
-	quest.53803754F28EDAC8.title: "More Clay"
 	quest.539BEDFFD44400A7.quest_desc: [
 		"The &6Motor&r was just what I needed to make a huge leap in technology!"
 		""
@@ -5338,7 +5217,6 @@
 		"While the &7Basic Capacitor&r does not provide any improvements to your machinery, it is the minimum requirement for most powered machines to function."
 	]
 	quest.54D361B81A53A872.title: "&fBasic Capacitor"
-	quest.5506C7C439CD8557.title: "Basic Sluicing Setup"
 	quest.550BD484CE96EAB1.title: "&dSupremium &fMachine Upgrade"
 	quest.551276B3354B653E.quest_desc: ["Craft a &dQuantum Computer Core&r using Advanced AE."]
 	quest.551276B3354B653E.quest_subtitle: "Make a AE2 Quantum Controller"
@@ -5463,7 +5341,6 @@
 		"We'll use a few of these to craft several &aArcane Pedestals&r. These are used in several recipes for both the &dEnchanting Apparatus&r and the &aImbuement Chamber&r."
 	]
 	quest.5759DA1D4FD37834.title: "&aSourcestone"
-	quest.575D6B46D6939B80.quest_desc: ["The &aFermenting Barrel&r is used to make &aRefined Canola&r, which can still be further improved into &cCrystallized Oil&r."]
 	quest.575F50E62EF3EE64.quest_desc: [
 		"While swimming between the debris, this planet has way more pressure than I'm used to."
 		""
@@ -5573,7 +5450,6 @@
 		"Shift right-click the air to clear stored settings."
 	]
 	quest.58982359699AFB7F.title: "&fConfiguration Card"
-	quest.58A5BC84D978DFA9.title: "Assorted Basic Seeds"
 	quest.58AA1E1E16977E47.quest_desc: [
 		"The &aCatalyst&r is the secret to activating the Crystal."
 		""
@@ -5608,7 +5484,6 @@
 	quest.59A6D7B544F1AE06.title: "&fElevators!"
 	quest.59AD05C4C9642285.quest_desc: ["The &2Iron Crafter&r has 27 &aPattern&r slots and works as fast as a fully upgraded &aAutocrafter&r."]
 	quest.59AD05C4C9642285.title: "&2Iron Crafter"
-	quest.59C66432BF9A86CC.quest_desc: ["&aEmpowered Diamantine Crystals&r are used in most advanced &6Actually Additions&r recipes."]
 	quest.5A34991062F66626.quest_desc: [
 		"The &dReactor&r needs to be made of rectangular walls, where the frame is made of &aReactor Wall&r blocks. The max size of a Reactor is 64 blocks per direction. Its interior needs to be identical in the vertical (y) axis."
 		""
@@ -5657,7 +5532,6 @@
 		"This item is best used together with &eJade&r, as that has more extensive support for &6NauTec.&r"
 	]
 	quest.5A637C0834B0D450.title: "&aPrism Monocle"
-	quest.5A9580FC374E1CA1.quest_desc: ["You can now produce the best fuel &6Actually Additions&r has to offer. Simply drop the &aEmpowered Canola Seed&r into &cCrystallized Oil&r and you have &dEmpowered Oil&r!"]
 	quest.5AC7EEC3D69AF032.quest_desc: [
 		"At this tier, you can now combine the shovel, pickaxe, and axe to create the &bCelestigem Paxel&r."
 		""
@@ -5771,8 +5645,6 @@
 	quest.5CCCCC773275CFAC.title: "&3Turbine &bPorts"
 	quest.5CDE33FC6A041416.quest_desc: ["The &3Autocrafter Manager&r allows you to configure all your &3Autocrafters&r from this single block."]
 	quest.5CDE33FC6A041416.title: "&3Autocrafter Manager"
-	quest.5D2A79B8289957F4.quest_subtitle: "Wood + Rope"
-	quest.5D2A79B8289957F4.title: "Wodden Sluice"
 	quest.5D41616086EA607A.quest_desc: [
 		"The journey to the &cLava Dimension&r is incredibly dangerous."
 		""
@@ -6092,7 +5964,6 @@
 		"These tasks can range from item manipulation and trading, to slave-like helpers for manual labour."
 	]
 	quest.6137DE875E13EF72.title: "&eSummoning Rituals"
-	quest.6156ADC039E1FF88.title: "Sand from Dirt Smashing"
 	quest.617363DDAA59D686.quest_desc: [
 		"If you're wanting to build an even bigger reactor, then it's time to free yourself from the limitations of the &eBasic&r blocks!"
 		""
@@ -6278,7 +6149,6 @@
 	quest.63516E977D8BC7C4.title: "&5Eldritch Chalice"
 	quest.6372CB70B09D27EA.quest_desc: ["The &6Marid Smelter&r functions like all other &bSmelters&r, but process things 99% faster than normal."]
 	quest.6372CB70B09D27EA.title: "&6Marid Smelter"
-	quest.638973CA02C988F9.quest_desc: ["Allows further redstone and comparator configuration."]
 	quest.63A28DBF66DBB1D2.quest_desc: [
 		"The &aME Requester&r allows you to set certain thresholds for items to keep in stock. "
 		""
@@ -6309,7 +6179,6 @@
 		"This generator is available as soon as you can craft &cBlazebloom Goo&r."
 	]
 	quest.63C6CCD277C86EF4.title: "&a\"Simple\" &fFuel Generator"
-	quest.63D20C3EBE89452A.quest_desc: ["&aEmpowered Palis Crystals&r are used to create &aGreenhouse Glass&r, which can be extremely useful as a roof above your farm."]
 	quest.63D831B65B0532F1.quest_desc: [
 		"If you've ever wanted to build in the sky but hate building a giant tower up to start building, the &dAngel Block&r has the solution."
 		""
@@ -6359,7 +6228,6 @@
 	]
 	quest.648083DCC5BDF216.title: "&fKinetic Generator"
 	quest.64B237B611F88036.title: "&5Eclipse Alloy Chestplate"
-	quest.64BD07394B19DEE6.title: "Fired Clay Bucket by using a Campfire"
 	quest.64BE2C84DF9B5195.quest_desc: [
 		"If I want to install any type of upgrade, I'll need to make an &6Upgrade Matrix&r."
 		""
@@ -6402,14 +6270,6 @@
 	quest.654FDAF241F10870.title: "&fActivating The &5Rift Portal"
 	quest.65523A9928B0AF3E.quest_desc: ["The &aTearstone Ring&r provides an immunity buff depending on what gem is slotted."]
 	quest.65523A9928B0AF3E.title: "&fTearstone Ring"
-	quest.656C99E9329443EB.quest_desc: [
-		"The &aEmpowerer&r will consume four surrounding items to empower your crystals."
-		""
-		"You'll need to set up your &aDisplay Stands&r two blocks away on each side of the &aEmpowerer&r."
-		""
-		"The position of items on the &aDisplay Stands&r do not matter, but you will need to power them."
-	]
-	quest.656C99E9329443EB.title: "Empowering Crystals"
 	quest.65A18B0DA64B7A42.quest_desc: [
 		"In &6I.E&r, items are generally moved around using various types of &aConveyor Belts&r."
 		""
@@ -6453,7 +6313,6 @@
 		"&dGraphite Electrodes&r can also be crafted through the metal press, without needing the blueprint, but will only have half of their usual durability."
 	]
 	quest.660443512BB2E867.title: "&dGraphite Electrode"
-	quest.662E830DC22A926A.title: "Extra Metals + Bone Meal"
 	quest.663460DE8AF7E464.quest_desc: [
 		"The &aInscriber&r is one of the most important machines in AE2."
 		""
@@ -6470,8 +6329,6 @@
 		"It comes with a Base Modifier of 3, which triples the energy storage and speed of the machine it is installed in."
 	]
 	quest.665EA6DF800CE815.title: "&dOctadic Capacitor"
-	quest.66C538C400058DA2.quest_subtitle: "Maybe Only 1 Type of Stone Piece"
-	quest.66C538C400058DA2.title: "Stone Pieces"
 	quest.66E3E6C2AE15DB9A.quest_desc: [
 		"I’m stranded on a shattered raft in an endless ocean. My supplies are gone. My crew is missing. &a&oI must survive&r."
 		""
@@ -6603,7 +6460,6 @@
 	quest.693320A7F24F202C.title: "&3Mining Underwater"
 	quest.6960E19480D31FE6.quest_desc: ["Placing an annihilation plane pointed at max build height generates infinite sky stone dust."]
 	quest.6960E19480D31FE6.title: "&fInfinite Sky Stone"
-	quest.69918800551B556C.title: "Dirt from Gravel Smashing"
 	quest.69AC1FABD1917612.quest_desc: [
 		"The &bIron Mesh&r I've made does an even better job at filtering out minerals in the sluice."
 		""
@@ -6636,7 +6492,6 @@
 		"You must have selected a &bPentacle&r layout from the &aDictionary of Spirits&r in order for the satchel to know what to select."
 	]
 	quest.6A84F3464CD7F0D5.title: "&cFeeling Lazy?"
-	quest.6A92431C258DF1F8.title: "Wood"
 	quest.6AA51581B0CA5271.quest_desc: [
 		"&aDisk Drives&r accept &bStorage Disks&r capable of holding items or fluids, and have several configuration options such as storage priority, insert/extract mode, void mode, and more."
 		""
@@ -6673,7 +6528,6 @@
 		"&6&o&nTASK&r: Craft &6Steel&r in the &6Oritech Foundry&r."
 	]
 	quest.6B3F61CE37AD6BEF.title: "&aFinally, Steel!"
-	quest.6BB84735385D232F.title: "In World Cobble Generator"
 	quest.6BB9FD515DFD8FF1.quest_desc: [
 		"&bAE2&r comes with a built in guide that you can access at any time within JEI."
 		""
@@ -6731,8 +6585,6 @@
 		"This sword has a much higher capacity for power, and allows you to install some of the best upgrades the mod has to offer."
 	]
 	quest.6C7F31673B12795D.title: "&5Eclipse Alloy Sword"
-	quest.6C880A8EDE2B6195.quest_subtitle: "Maybe more Variations that weren't possible and more!"
-	quest.6C880A8EDE2B6195.title: "More Agricultural Resources"
 	quest.6CA3339B472F4464.quest_desc: [
 		"&dProcessing Units&r unlock the ability to craft more advanced machines and technology."
 		""
@@ -6749,11 +6601,6 @@
 		"This machine can also be used to make &2Vegetable Oil&r and &cLubricant&r!"
 	]
 	quest.6CD6367FB419EA35.title: "&fThermopneumatic Processing Plant"
-	quest.6CE6099F8D21B9F0.quest_subtitle: "2 Times more Efficient than Vanilla but still using Coal"
-	quest.6CE6099F8D21B9F0.title: "Cast Iron Furnaces"
-	quest.6D0A9E5A19926B68.quest_desc: ["Opened 100 Treasure Chests"]
-	quest.6D0A9E5A19926B68.quest_subtitle: "You're a Person of Fortune and you must seek your Fortune."
-	quest.6D0A9E5A19926B68.title: "Treasure Hunter III"
 	quest.6D2B6421B1115667.quest_desc: [
 		"Instead of storing Iron Nuggets, Ingots, and Blocks in 3 separate drawers, you can store them all in a &aCompacting Drawer&r."
 		""
@@ -6898,8 +6745,6 @@
 		"You spawn in the &aLobby&r! To start your adventure, head through the portal and choose your starting ship."
 	]
 	quest.70A09D5CFC69EA43.title: "Welcome To &6Oceanblock 2&r!"
-	quest.70D1D3AAF3ECAE8B.title: "Starter Items"
-	quest.70D2CB50FE30A825.title: "Sluice Water Pump"
 	quest.70D723ED513104E2.quest_desc: [
 		"In this pack, passive mobs do not naturally spawn at all, while hostile mobs will only spawn in a dark room under the sea level."
 		""
@@ -6914,7 +6759,6 @@
 		"This dirt will speed up the spawning of hostile mobs, and can be turned off by turning on the lights."
 	]
 	quest.70D723ED513104E2.title: "&fCreating Mob Farms"
-	quest.70F5BF5E636C3BD5.quest_desc: ["By throwing iron ingots into the laser, you can get &aEnori Crystals&r, which are used in machine recipes and casings."]
 	quest.71024D8DC19834AC.quest_desc: [
 		"If you're looking to store your items &bDigitally&r, you'll want to make the &aDisk Drive Bay&r and some &6Storage Cells&r."
 		""
@@ -6954,7 +6798,6 @@
 	]
 	quest.7157B4069731D802.quest_subtitle: "Shocking"
 	quest.7157B4069731D802.title: "&6Pump It Up!"
-	quest.71BC6F556F9940E3.title: "Dust Sluicing"
 	quest.71C0BC71D3B45690.quest_desc: [
 		"Keep an eye out for chests, crates, and mobs underwater."
 		""
@@ -7103,8 +6946,6 @@
 	quest.736EF0026F658DA7.title: "&2Tier 2 &fSeeds"
 	quest.7380416E70BEAD65.quest_desc: ["&aFlax Seeds&r give you string when harvested and can be found inside underwater farm globes."]
 	quest.7380416E70BEAD65.title: "&fFlax Seeds"
-	quest.738BC3C4DE6A738B.quest_subtitle: "Maybe more Variations of Stone Pieces"
-	quest.738BC3C4DE6A738B.title: "More Stone Pieces"
 	quest.739F075AA8F4DA49.quest_desc: [
 		"The &dArtisanal Ritual Satchel&r functions similarly to the &aApprentice Ritual Satchel&r."
 		""
@@ -7286,12 +7127,6 @@
 		"Making this generator becomes available once you can make &dFlux Gates&r!"
 	]
 	quest.7696CBA26A4A220E.title: "&fBig Solar Panel"
-	quest.769932185DE95BD5.quest_desc: [
-		"Throwing a Block of Quartz into the laser will give you Ethetic Quartz, and throwing a Chiseled Block of Quartz will give you its green variant."
-		""
-		"You will need 3 of each to make a &aDisplay Stand&r."
-	]
-	quest.769932185DE95BD5.title: "Ethetic Quartz"
 	quest.76B2ADCA34E95BAD.quest_desc: [
 		"Why should I have to craft everything by hand when I have a Motor now?"
 		""
@@ -7309,9 +7144,6 @@
 		"This compound can be utilized to create budding amethyst in an &aAssembler&r, as well as being needed to make the &6Enderic Lens&r."
 	]
 	quest.76F41BF761405713.title: "&aEnderic Compound"
-	quest.76F42D4690CF41AC.quest_desc: ["Collect all Types of Fish added by the Tides Mod."]
-	quest.76F42D4690CF41AC.quest_subtitle: "In the depths where light fades, one does not fish for sustenance, but to glimpse what stirs beneath."
-	quest.76F42D4690CF41AC.title: "Oceanic Collector"
 	quest.77071C25D4B5AA43.quest_desc: [
 		"The sluice system has proven invaluable. The minerals it extracts might hold the key to advancing my survival efforts."
 		""
@@ -7326,7 +7158,6 @@
 		"Configuring them is made easy using the &aYeta Wrench&r. If any pipe is hidden beneath a Facade, holding the wrench in your hand will uncover them for easy configuration."
 	]
 	quest.77372AD6C4049263.title: "&6EnderIO &dConduits"
-	quest.77699ED7CEF764BD.quest_desc: ["The basic &aLens&r is only used as a crafting material for other lenses."]
 	quest.7771C7CE9A9C6872.quest_desc: [
 		"I believe I have everything to access the &cLava Dimension&r now."
 		""
@@ -7967,14 +7798,6 @@
 	quest.7FF04E6E35CA419F.quest_desc: ["While out adventuring in the world, you are likely to run into &9Sourceberry Bushes&r. These will drop Sourceberries when harvested that can be eaten to give &9Mana Regen&r for a few seconds!"]
 	quest.7FF04E6E35CA419F.title: "&bRestoring Mana"
 	quest.7FF2F7E49EF7512E.title: "&2Prudentium &fMachine Upgrade"
-	quest.7FFBB32352098DF4.quest_desc: [
-		"&6Oritech&r is a tech mod centered around customizable multiblock machines that will change the way you use tech mods!"
-		""
-		"From basic ore processing to setting up the &dParticle Accelerator&r, this mod has it all."
-		""
-		"To get started, you'll need some &aRaw Nickel&r as this is the main crafting mat for the mod."
-	]
-	quest.7FFBB32352098DF4.title: "&6Welcome To Oritech&r!"
 	reward.16C69B8BA9FBE5D1.title: "Summon Dinnerbeef"
 	reward.2ECFC29F1290F82C.title: "Summon Saereth"
 	reward.4D3ECD71ADB0D468.title: "Paraxox Machine"
@@ -8004,7 +7827,6 @@
 	task.01C2880124C104B5.title: "&fSummon a &ePossessed Weak Shulker"
 	task.020E0F95DC60069D.title: "Summon a &7Foliot Smelter"
 	task.027A2DFFEB1A7AC1.title: "&cIhagan's Possessions"
-	task.0296805497AADD1C.title: "Tier 1 & 2 Machine Cores"
 	task.02E6504A12BEF04F.title: "&fSummon a &6Marid Crusher"
 	task.033C0800D02082EF.title: "&fSummon a &aWater Animal"
 	task.035C4884AAC6C3AB.title: "Managing Teams"
@@ -8021,18 +7843,11 @@
 	task.08061F73E1D9775F.title: "Batteries"
 	task.081862F8BA857882.title: "&3Turbine &fWalls"
 	task.089B53BB412A3113.title: "&fSummon a &aWife"
-	task.08A176AF81AFB67F.title: "&bImperium &fGear"
 	task.09319F8A1514CF60.title: "Exporters"
 	task.0A6AA7DD87D2EDE2.title: "&cDemonic Partners"
-	task.0AA37BBA611370CE.title: "&6JustDire's &fEmpowered Coal"
 	task.0AE9E3C1553154B6.title: "Tier 1 \\&\\ 2 Machine Cores"
 	task.0B432770D3EE9EC1.title: "Summon a &cMachine Operator"
-	task.0BC008CCA1D776AF.title: "specifics of importers"
-	task.0C41CFCD491848EC.title: "&aInferium &fArmor"
 	task.0C47F959959238CA.title: "Summoned a &dThunderstorm Spirit"
-	task.0D0541DC3C0F1FDC.title: "&dSupremium &fGear"
-	task.0D5EE3F67BB08F56.title: "info quest"
-	task.0E25D1E23755E6A1.title: "specifics of variable cards"
 	task.0E8C4E7C9C329FA2.title: "&eObserve&f: Lightning Rod"
 	task.0F323A1897237ED1.title: "Summon a &cSunshine Spirit"
 	task.0F75E13DD8F9C33A.title: "Thank You"
@@ -8054,22 +7869,16 @@
 	task.17C371D0A671264A.title: "Personal Storage"
 	task.17E5AF15A0633680.title: "&dRings of Discount"
 	task.17F5C28F412FABC5.title: "&fSummoned a &ePossessed Witch"
-	task.1817578EA1A618AB.title: "&bImperium &fArmor"
 	task.183FEFA2AEF46058.title: "Observe &aSpirit Fire"
 	task.185302C49E85B5E3.title: "&fSummon a &aDeer"
-	task.189BF2558580BC34.title: "Water Strainer"
 	task.1A02CBDB99C6928B.title: "&fBlock Variants"
 	task.1A02DE93233BF8FB.title: "&cHeat Sources&r"
 	task.1A3819027110CDC5.title: "&fSummon a &aCommon Animal"
 	task.1A712E5D65A28EF4.title: "&dPocket Storage&f!"
-	task.1AE6891519569A4C.title: "&fFurnators"
 	task.1B49CC94C54373F4.title: "&fSummon a &ePossessed Hoglin"
 	task.1B7ED750DCA724D1.title: "&fSummon a &ePossessed Elder Guardian"
 	task.1BB51471E9C7949F.title: "&bPentacle&r Complete"
-	task.1BDB4067283009F6.title: "Gather starter materials"
 	task.1C0BB83393437BDF.title: "&fComponent Interfaces"
-	task.1C1B6CA8991CBB5D.title: "&fMagmators"
-	task.1CE8A62210A2D217.title: "&eObserve&f: Alloy Kiln"
 	task.1D13D516425A8FDE.title: "&bPentacle&r Complete"
 	task.1DBB6B2E600D2533.title: "Any Hoe"
 	task.1E1BD8B23B99DBBE.title: "&fSummoned a &ePossessed Skeleton"
@@ -8081,16 +7890,11 @@
 	task.2147ADCFC6287D39.title: "Water Strainer"
 	task.214F322313DAA976.title: "Underwater Mining"
 	task.21B0302A2FE85E44.title: "&fSulfuric Acid"
-	task.21E4AB2DCB81A632.title: "&eObserve&f: Crude Blast Furnace"
 	task.220243C996A84559.title: "Sacks"
 	task.221C0FFE873F2F5E.title: "&dConduits"
 	task.223BF1DD305A9FC5.title: "Tier Upgrades"
-	task.2243DF35821E319A.title: "The Rift "
-	task.2289C786FE0C1252.title: "Wooden Tools"
-	task.228E18B91C6F4249.title: "&dSupremium &fArmor"
 	task.22D74C02413B61B9.title: "Observe A &dShadowbeast&r"
 	task.22F3392195920FE1.title: "Log Entry 002"
-	task.2307FBB6846EF266.title: "&6Resource Generation&f!"
 	task.23DB2322C9E7ACFA.title: "Tier 5 and 6 Machine Cores"
 	task.2499252075BAB96E.title: "&aTier 1 &fSeeds"
 	task.250E86F309F06DC5.title: "Summon a &7Foliot Janitor"
@@ -8105,14 +7909,11 @@
 	task.2A412DCB63958D36.title: "Log Entry 008"
 	task.2AA8FAB14D94EF54.title: "Complete This Quest"
 	task.2B2AC5A9A28F14A9.title: "Accumulators"
-	task.2B768B49E9DECC0C.title: "&dReactor &fParts"
 	task.2BB5021FC9A3E6EB.title: "&fSummon an &aUnbound Parrot"
 	task.2C1DE5245FEB3956.title: "Examples of Moderators"
-	task.2C8687501A9C54A8.title: "&2Prudentium &fGear"
 	task.2CA99A333EDFB6FC.title: "&aEssence Farmlands"
 	task.2DCE94139CB2078D.title: "&aUtility Upgrades"
 	task.2E079C677B170563.title: "&fFoundation Chalks"
-	task.2E2AAC08F926D8EE.title: "&fPower \\&\\ You"
 	task.2E67B0C0C745A4DD.title: "Log Entry 013"
 	task.2EE3E482A1A9CA90.title: "&fSummon a &aFairy"
 	task.307A38BAB131FECA.title: "Collecting Souls"
@@ -8120,8 +7921,6 @@
 	task.31DCC2E3E14BBC4C.title: "This Is All I Have"
 	task.327E3C53D0FEA46E.title: "&3Turbine &fEnergy Port"
 	task.32FB3083ABF6FFB4.title: "&fMekanism's Energy Cable"
-	task.3301DA41D5748DCE.title: "&fImproving your setup"
-	task.33E428135EC63BC7.title: "&fPlayer Transmitters"
 	task.342F86EE720F642F.title: "Log Entry 015"
 	task.346A097A266F1BCD.title: "&fA Note For The Questline"
 	task.34BE5288F4C14139.title: "&bBattlemage Set"
@@ -8140,11 +7939,9 @@
 	task.373810705E9367E4.title: "&bPentacle&r Complete"
 	task.37E5BA11AD84D7AF.title: "&fRotor Blades"
 	task.384B6BCA1FEDF650.title: "&fRepair Any Tool"
-	task.386D9AA214E6D415.title: "&fUseful Upgrades"
 	task.3976B625344DFBB1.title: "&cIhagan's Animals"
 	task.39F659B8811B8581.title: "&fMekanism's Gas Tubes"
 	task.3A3DB763BBBC3F31.title: "&eObserve&f: Improved Blast Furnace"
-	task.3AEB047F019E26EB.title: "Visit The &cNether&r"
 	task.3B91067C07169C66.title: "Spiritual Decay"
 	task.3BD5ADDC5C07F492.title: "&fSummon a &aShub Niggurath"
 	task.3C30835D105E888F.title: "&fFluid Drawers"
@@ -8159,8 +7956,6 @@
 	task.3F405FB146055F6D.title: "&fSacrifices"
 	task.3F5A6F2680A95A43.title: "&fReaders \\&\\ Writers"
 	task.3F7FE89F1DBD4A48.title: "&eObserve&f: Squeezer"
-	task.3F8CD319BDBC509E.title: "&6Awakened Supremium &fArmor"
-	task.3F9738E807BF46DA.title: "Activate The Portal"
 	task.400902217F620389.title: "&eObserve&f: &dResource Nodes"
 	task.40E0C4BFAB2B3608.title: "&dAbras' Possessions"
 	task.40F05F6EC4A106F4.title: "&fSummon a &aRideable Animal"
@@ -8175,7 +7970,6 @@
 	task.42FAF622DDC2AEA0.title: "&cTier 3 &fSeeds"
 	task.4309B43CD4447705.title: "Construction Sticks"
 	task.43333831CA15EA20.title: "&fSummon a &ePossessed Warden"
-	task.43894323CBB94636.title: "in testing"
 	task.43E37A07733FB8E4.title: "&bSorceror Set"
 	task.44471E3598AA381B.title: "&2Tier 2 &fMob Seeds"
 	task.446D5F05F0D41082.title: "&cTier 3 &fMob Seeds"
@@ -8190,33 +7984,24 @@
 	task.4750B6095A6DC2F2.title: "&eObserve&f: Crusher"
 	task.4770154ADE2ED622.title: "&fCreating Your First &dSpell"
 	task.48693C868CF2C4D6.title: "Summon an &7Otherworld Sapling Trader"
-	task.48BB22683A4C50AD.title: "&aInferium &fGear"
 	task.48DC30FE8B5DEC6D.title: "&6Liquid Lithium"
 	task.497CF86F5BC5A7D0.title: "Basic Cables"
 	task.498D86D3DCD85DE3.title: "Complete This Quest"
 	task.4A0037264C36EBE1.title: "&eObserve&f: &dArc Furnace"
 	task.4B48F3912AE46B3C.title: "&fSummoned a &ePossessed Phantom"
-	task.4B65088186551D3C.title: "&fVoid Upgrades"
 	task.4B67D8495CB6403D.title: "Gems"
-	task.4BBAE72B18D2379D.title: "hidden"
-	task.4BEC813158265CFD.title: "&fSolar Panels"
 	task.4C37818287E9D1ED.title: "&eObserve&f: Diesel Generator"
-	task.4C6F7EC282CFD619.title: "&cHeat &fManagement"
 	task.4CB6CE40C86BF2E5.title: "&aReactor Rods"
 	task.4DC9AD2844DE4A7A.title: "Complete This Quest"
 	task.4DDC10B7CDEA5CB5.title: "&fInterfaces"
-	task.4E458EB58B7A7F99.title: "Sluicing Setup"
 	task.4EA49CA37D98E3DF.title: "Complete This Quest"
 	task.4F3BD1ECA2A53285.title: "&fMekanism's Fluid Pipes"
 	task.4F725B8E1BB9B8D1.title: "&eBinding Rituals"
 	task.4FA3365369CB3D93.title: "Superheated Sources"
 	task.50518A2356316BEF.title: "&bPentacle&r Complete"
-	task.506C293E06A5C513.title: "&fThermo Gens"
 	task.5078BE981F759D0F.title: "Carry On"
 	task.50AAF21773156546.title: "Understanding IO Interfaces"
 	task.5110161504E22255.title: "&fPurify &eVex"
-	task.51876BE373B08431.title: "&dEnder &fGates"
-	task.51960CB0D71494BF.title: "&fReactors"
 	task.51D92D338F879BE2.title: "Complete This Quest"
 	task.51E0FB26781697CB.title: "Backpack Tiers"
 	task.52DC2C96BC93F381.title: "Summon a &7Foliot Transporter"
@@ -8225,26 +8010,19 @@
 	task.53A96A871A0DB011.title: "&bPentacle&r Complete"
 	task.543F7E507C47F2EB.title: "&fRepair Armor"
 	task.5483D23444F3E019.title: "&fSummon a &aDragon"
-	task.5497776BC7345F6B.title: "explain most basic part (logic cable)"
 	task.549CC333BCDC3F55.title: "Visit The &cLava Dimension&r"
 	task.553BD544A0125D67.title: "&bPentacle&r Complete"
 	task.555B507B8B216CE2.title: "&3Turbine &fControllers"
 	task.55B1C70507F60EDF.title: "&fThe &bAE2 Guide"
 	task.55CC22F0E7476029.title: "&fSummoned an &6Iesnium Golem"
-	task.562BBDEDC43785BC.title: "Colors"
 	task.56A35A967954A4C2.title: "&aDrawers"
-	task.56AEAE6BD791EA6C.title: "&fEnergy Cables"
-	task.56BA1011DDE093D0.title: "&fRaw Osmium Ore"
 	task.574369B60421C9FF.title: "Banding Materials"
 	task.575F4232C0E9D957.title: "&fMagical Equipment"
-	task.57A9D2B9030E96F9.title: "&2Prudentium &fArmor"
 	task.57FEAD1653F0F2DD.title: "&fSummon a &aVillager"
 	task.582842DFA3989416.title: "&fSummon a &aMummy"
-	task.582B6A7015E01DBA.title: "Stone Tools"
 	task.58C446166902A90E.title: "&fSummon a &aHusband"
 	task.58F89C3013128227.title: "Log Entry 014"
 	task.591E2F53EFC69C37.title: "&9Tier 2"
-	task.5959FB581DA44EC7.title: "Lost in the Ocean"
 	task.59A6CCFD3FCB5EED.title: "Complete This Quest"
 	task.5A0B7C6C05EEBEE2.title: "&6Drawer Upgrades"
 	task.5A2372373A4356E2.title: "Commands"
@@ -8252,7 +8030,6 @@
 	task.5A9010D4E8B80E2A.title: "Empowered Crystal Blocks"
 	task.5AAC61AE69FC0089.title: "Steam Power"
 	task.5AC8CFBCB4375AC0.title: "Summoned an &dAfrit Smelter"
-	task.5B0B7A1B78FA15B6.title: "&fEnergy Cells"
 	task.5B67BBC81A3B88FB.title: "Log Entry 016"
 	task.5B8D61770B7554D0.title: "&fGeneral Storage"
 	task.5BE8C72BDBCC78CE.title: "&eFamiliar Rituals"
@@ -8267,39 +8044,27 @@
 	task.5FD3ED03945F754B.title: "&fSummon a &aParrot"
 	task.60763988647E0462.title: "&dMagic &fin a Jar"
 	task.60789ACB2B0A6E74.title: "&bImbued Essences"
-	task.609F04747AC7E954.title: "&aOccultism's &fDemon Miners"
-	task.60AE0E54D1CAE9EE.title: "&fBatteries"
 	task.60ED1CC486A3405C.title: "Log Entry 017"
 	task.612FC6A5C40DE21C.title: "Log Entry 010"
 	task.6130E9ED81C8EECD.title: "&eMagical Storage"
-	task.6149E8B94920BEB3.title: "&fStack Upgrades"
 	task.62444557DFD28C36.title: "&aHedyrin's Animals"
 	task.63631EC45A5E0BD0.title: "&eObserve&r: Auto Workbench"
 	task.63B6D52741114570.title: "Summon a &7Foliot Lumberjack"
-	task.63C4D2F3F7059C8E.title: "&fAuto-Pickup Upgrades!"
 	task.641D482C7D7DFE22.title: "Teleport Back Home"
 	task.643C260144990936.title: "&fOn Walkabout"
-	task.64FB244EA529407B.title: "Welcome To EnderIO!"
-	task.654450BCAE6FF1CA.title: "&cTertium &fArmor"
 	task.65ABFF26ECEB2A3D.title: "Rift Armor"
 	task.65B8627FFE5418FB.title: "Log Entry 012"
 	task.662D03E3723BAD0C.title: "Sapling"
-	task.66C2DA66205CF9F9.title: "Ore Boulders"
 	task.676CCF6511031CB3.title: "Log Entry 001"
 	task.67773EAE20B67BD2.title: "Summon a &cDawn Spirit"
 	task.67A22BBA4C91522B.title: "Item Use"
 	task.681570B1424CE111.title: "Complete This Quest"
-	task.68E6367E2F80DCBE.title: "Powered Mining Tools"
-	task.69165B138F6A0983.title: "&cTertium &fGear"
-	task.69A9B5B0B534F7D4.title: "Frickin' Laser Beams"
 	task.6A2D276566E902AD.title: "&bPentacle&r Complete"
 	task.6A8905866514F79D.title: "&fRessurect &eFamiliar"
-	task.6ADC311A6F201C21.title: "&dEnder &fCells"
 	task.6B0602266368826B.title: "&ePossession Rituals"
 	task.6B7174DAB059F658.title: "Log Entry 004"
 	task.6B8157688CD23283.title: "Summoned a &aBlacksmith"
 	task.6B9EDB6F4966725F.title: "Building Gadgets"
-	task.6C0552207D1C2C04.title: "Filtering Interfaces"
 	task.6C1AB8986784E504.title: "&eObserve&f: Mixer"
 	task.6CDF504643794087.title: "&eObserve&f: Bottling Machine"
 	task.6E326027133166B6.title: "&aHedyrin's Possessions"
@@ -8318,13 +8083,10 @@
 	task.73BC1AB559F02D2A.title: "Importers"
 	task.74A90A0754D1037E.title: "Log Entry 006"
 	task.75950ADE1D19EBBB.title: "Summon a &cDusk Spirit"
-	task.75A3F0A8FEBD44C4.title: "how to import from a chest etc"
 	task.7675055D1AE5D019.title: "Summon a &cDjinni Smelter"
 	task.76A47BD1041539C1.title: "&fSummon a &aSmall Animal"
 	task.76A6B2D6E28D494F.title: "&fItem Summons"
-	task.76CF3F2C875B9EAF.title: "&6Awakened Supremium &fGear"
 	task.76F6FBEEF39FF917.title: "Summoned a &dRainy Weather Spirit"
-	task.7707248A3E8AEB8D.title: "&dReactor &fReactants"
 	task.772E7B17FF9CE76E.title: "&fSummon a &aBeaver"
 	task.77B96BEA9D8D8654.title: "&eObserve&f: Refinery"
 	task.78869974512F8AD0.title: "Elevators"
@@ -8339,6 +8101,4 @@
 	task.7EA1CB8D304927B8.title: "On A STICK!"
 	task.7F7994DE4B55D7F6.title: "Welcome To &6Oceanblock 2&r"
 	task.7F7F60B4E9A074FE.title: "Crystal Blocks"
-	task.7F7FE63EA06240E6.title: "&fTime for an &5Upgrade!"
-	task.7FB4D75ADDA4D50D.title: "Ore Boulders"
 }

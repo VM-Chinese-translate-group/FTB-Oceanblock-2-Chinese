@@ -2015,9 +2015,6 @@
 					count: 12
 					id: "15FA3DEDE91C00F3"
 					item: {
-						components: {
-							"ftbquests:missing_item": "productivemetalworks:fire_bricks"
-						}
 						count: 1
 						id: "productivemetalworks:black_fire_bricks"
 					}
